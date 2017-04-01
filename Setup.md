@@ -5,10 +5,10 @@ Downloading and installing data science-related python packages can be hard and 
 Download and install Anaconda (Python 3.6 version, 64-bit installer): https://www.continuum.io/downloads#windows
 
 Installation notes:
-* If you already have Python installed on your system, you probably want to not add Anaconda to the PATH environment variable. In that case, use Anaconda Prompt for command line needs.
+* If you already have Python installed on your system, it is wise to uncheck "Add Anaconda to my PATH environment variable" and "Register Anaconda as my default python 3.6". The following instructions assume that these two options have been unchecked.
 * You don't need Anaconda Cloud
 
-Start `cmd` (or Git Bash, if you prefer that) and run
+Start "Anaconda Prompt" and run
 
 * `conda create --name tensorflow python=3.5`
 * `activate tensorflow`
