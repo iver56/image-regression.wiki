@@ -1,1 +1,1 @@
-1. [Setup](setup)
+1. [Setup](Setup)
