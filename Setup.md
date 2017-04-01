@@ -6,7 +6,7 @@ Download and install Anaconda (Python 3.6 version, 64-bit installer): https://ww
 
 Installation notes:
 * If you already have Python installed on your system, it is wise to uncheck "Add Anaconda to my PATH environment variable" and "Register Anaconda as my default python 3.6". The following instructions assume that these two options have been unchecked.
-* Unckeck "Learn more about Anaconda Cloud" in the last step
+* You probably don't need Anaconda Cloud
 
 Start "Anaconda Prompt" and run
 
