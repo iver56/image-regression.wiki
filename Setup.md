@@ -29,3 +29,8 @@ https://docs.continuum.io/anaconda/install-linux
 * `pip install keras`
 
 Check your installation by running `python -c "import keras"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
+
+# Setting up your IDE
+It's a good idea to tell your integrated development environment (IDE) which Python interpreter you're using, so it can run Python scripts in the correct environment and be smart about coding assistance features such as code completion.
+
+More info: https://docs.continuum.io/anaconda/ide_integration
