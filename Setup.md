@@ -12,6 +12,7 @@ Start "Anaconda Prompt" and run
 
 * `conda create --name tensorflow python=3.5`
 * `activate tensorflow`
+* `conda install scipy`
 * `pip install tensorflow`
 * `pip install keras`
 
