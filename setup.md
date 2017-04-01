@@ -1,0 +1,18 @@
+# Windows
+
+Download Anaconda (Python 3.6 version, 64-bit installer): https://www.continuum.io/downloads#windows
+
+Installation notes:
+* If you already have Python installed on your system, you may not want to not add Anaconda to the PATH environment variable. In that case, use Anaconda Prompt instead of cmd.exe for command line needs.
+* You don't need Anaconda Cloud
+
+Start `cmd` (or Git Bash, if you prefer that) and run
+
+* `conda create --name tensorflow python=3.5`
+* `activate tensorflow`
+* `pip install tensorflow`
+* `pip install keras`
+
+# Ubuntu
+
+https://docs.continuum.io/anaconda/install-linux
