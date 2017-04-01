@@ -16,3 +16,8 @@ Start `cmd` (or Git Bash, if you prefer that) and run
 # Ubuntu
 
 https://docs.continuum.io/anaconda/install-linux
+
+* `cd ~/anaconda3/bin`
+* `./conda create --name tensorflow python=3.5`
+* `source activate tensorflow`
+* Running `which python` should now print something like `/home/yourusername/anaconda3/envs/tensorflow/bin/python`
