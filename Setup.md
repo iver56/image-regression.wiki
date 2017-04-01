@@ -2,10 +2,10 @@ Downloading and installing data science-related python packages can be hard and 
 
 # Windows
 
-Download Anaconda (Python 3.6 version, 64-bit installer): https://www.continuum.io/downloads#windows
+Download and install Anaconda (Python 3.6 version, 64-bit installer): https://www.continuum.io/downloads#windows
 
 Installation notes:
-* If you already have Python installed on your system, you may not want to not add Anaconda to the PATH environment variable. In that case, use Anaconda Prompt for command line needs.
+* If you already have Python installed on your system, you probably want to not add Anaconda to the PATH environment variable. In that case, use Anaconda Prompt for command line needs.
 * You don't need Anaconda Cloud
 
 Start `cmd` (or Git Bash, if you prefer that) and run
@@ -14,6 +14,8 @@ Start `cmd` (or Git Bash, if you prefer that) and run
 * `activate tensorflow`
 * `pip install tensorflow`
 * `pip install keras`
+
+Check your installation by running `python -c "import keras"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
 
 # Ubuntu
 
@@ -24,3 +26,6 @@ https://docs.continuum.io/anaconda/install-linux
 * `source activate tensorflow`
 * Running `which python` should now print something like `/home/yourusername/anaconda3/envs/tensorflow/bin/python`
 * `pip install tensorflow`
+* `pip install keras`
+
+Check your installation by running `python -c "import keras"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
