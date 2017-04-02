@@ -13,8 +13,8 @@ Start "Anaconda Prompt" and run
 * `conda create --name tensorflow python=3.5`
 * `activate tensorflow`
 * `conda install scipy`
-* `pip install tensorflow`
-* `pip install keras`
+* `pip install tensorflow==1.0.1`
+* `pip install Keras==2.0.2`
 
 Check your installation by running `python -c "import keras"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
 
@@ -26,8 +26,8 @@ https://docs.continuum.io/anaconda/install-linux
 * `./conda create --name tensorflow python=3.5`
 * `source activate tensorflow`
 * Running `which python` should now print something like `/home/yourusername/anaconda3/envs/tensorflow/bin/python`
-* `pip install tensorflow`
-* `pip install keras`
+* `pip install tensorflow==1.0.1`
+* `pip install Keras==2.0.2`
 
 Check your installation by running `python -c "import keras"`. If no error appears, the installation should be fine. If it outputs "Using TensorFlow backend.", that's okay.
 
