@@ -11,5 +11,15 @@ image = [
 ```
 In this image, the top left pixel is black, the center pixel is grey and the rightmost pixels are white. A neural network can learn to represent this image.
 
-**Input**: (x, y) coordinates
-**Output**: Pixel brightness (value between 0 and 1)
+This gives us the following mapping from coordinates to pixel brightness values:
+```
+(0, 0) => 0
+(1, 0) => 130
+(2, 0) => 255
+(0, 1) => 40
+(1, 1) => 170
+(2, 1) => 255
+(0, 2) => 80
+(1, 2) => 210
+(2, 2) => 255
+```
