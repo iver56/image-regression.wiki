@@ -29,3 +29,39 @@ A neural network can be viewed as a function approximator that can learn this ma
 * divide x coordinates by the image width
 * divide y coordinates by the image height
 * divide pixel brightness values by 255
+
+Here's some code to represent our little image and preprocess the data:
+
+```python
+import numpy as np
+
+image = [
+    [0, 130, 255],
+    [40, 170, 255],
+    [80, 210, 255]
+]
+image = np.array(image)
+image = np.divide(image, 255.0)
+print('Image with shape {0}:'.format(image.shape))
+print(image)
+image_width, image_height = image.shape  # (3, 3)
+
+x = []
+y = []
+for i in range(image_height):
+    for j in range(image_width):
+        x.append(
+            [i / image_height, j / image_width]
+        )
+        y.append(
+            [image[i][j]]
+        )
+x = np.array(x)
+y = np.array(y)
+
+print('\nScaled coordinates (input):')
+print(x)
+
+print('\nScaled pixel brightness values (output):')
+print(y)
+```
