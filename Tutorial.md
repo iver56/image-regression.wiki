@@ -42,9 +42,9 @@ image = [
 ]
 image = np.array(image)
 image = np.divide(image, 255.0)
+image_width, image_height = image.shape
 print('Image with shape {0}:'.format(image.shape))
 print(image)
-image_width, image_height = image.shape  # (3, 3)
 
 x = []
 y = []
