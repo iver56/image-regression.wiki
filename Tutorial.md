@@ -97,8 +97,7 @@ To train the model on the neatly prepared data, do
 ```python
 model.fit(x, y, epochs=500)
 ```
-
-The loss should go down from around [0.5, 0.3] to somewhere around [0.05, 0.1]
+`epochs=500` means it'll sweep the data 500 times during the training process. The loss should go down from around [0.5, 0.3] to somewhere around [0.05, 0.1]
 
 To see what the neural network learned, do
 ```python
