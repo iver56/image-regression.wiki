@@ -1,4 +1,4 @@
-A neural network can learn a mapping from (x, y) coordinates to pixel brightness. To get an intuitive understanding of how that would work, feel free to visit http://playground.tensorflow.org and play around. Select "Regression" in the "Problem type" dropdown menu.
+A neural network can learn a mapping from (x, y) coordinates to pixel brightness. To get an intuitive understanding of how that would work, feel free to visit http://playground.tensorflow.org and play around.
 
 Let's use the following greyscale image as example:
 
@@ -43,7 +43,7 @@ image = [
 image = np.array(image)
 image = np.divide(image, 255.0)
 image_width, image_height = image.shape
-print('Image with shape {0}:'.format(image.shape))
+print('Image with shape {}:'.format(image.shape))
 print(image)
 
 x = []
@@ -74,7 +74,7 @@ For now, let's use a tiny neural network, something like this:
 
 The data flows from left to right. In each node, two things happen: 1) All incoming signals are added together and 2) that sum is passed through an activation function. This function can be as simple as a rectifier, f(x) = max(0, x). This function is actually quite popular, and is typically referred to as "ReLU" (Rectified Linear Unit). The output of the activation function becomes the output of the node.
 
-If we use the Keras library, the following code corresponds to the illustration above:
+Given that we use the Keras library, the following code corresponds to the architecture described above:
 ```python
 from keras.models import Sequential
 from keras.layers import Activation, Dense
@@ -85,3 +85,24 @@ model.add(Activation('relu'))
 model.add(Dense(1))
 model.add(Activation('relu'))
 ```
+
+When it comes to training this model, we need to define a [loss function](https://keras.io/losses/) and an [optimizer](https://keras.io/optimizers/). Read up on it if you want, but don't worry too much about the details.
+
+```python
+model.compile(loss='mean_squared_error', optimizer='sgd')
+```
+
+To train the model on the neatly prepared data, do
+
+```python
+model.fit(x, y, epochs=1000)
+```
+
+To see what the neural network learned, do
+```python
+predicted_image = model.predict(x, verbose=False).reshape(image.shape)
+print('\nPredicted image:')
+print(predicted_image)
+```
+
+The result may not be perfect, but at least it's a start
