@@ -65,3 +65,23 @@ print(x)
 print('\nScaled pixel brightness values (output):')
 print(y)
 ```
+
+Go ahead and run the code. All good? Great! Let's move on and actually train a neural network on this data.
+
+For now, let's use a tiny neural network, something like this:
+
+![Simple neural network](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Neural_network.svg/400px-Neural_network.svg.png)
+
+The data flows from left to right. In each node, two things happen: 1) All incoming signals are added together and 2) that sum is passed through an activation function. This function can be as simple as a rectifier, f(x) = max(0, x). This function is actually quite popular, and is typically referred to as "ReLU" (Rectified Linear Unit). The output of the activation function becomes the output of the node.
+
+If we use the Keras library, the following code corresponds to the illustration above:
+```python
+from keras.models import Sequential
+from keras.layers import Activation, Dense
+
+model = Sequential()
+model.add(Dense(5, input_dim=2))
+model.add(Activation('relu'))
+model.add(Dense(1))
+model.add(Activation('relu'))
+```
