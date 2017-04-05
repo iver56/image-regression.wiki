@@ -9,9 +9,9 @@ image = [
     [80, 210, 255]
 ]
 ```
-In this image, the top left pixel is black, the center pixel is grey and the rightmost pixels are white. A neural network can learn to represent this image.
+In this image, the top left pixel is black, the center pixel is grey and the rightmost pixels are white.
 
-This gives us the following mapping from coordinates to pixel brightness values:
+The image can be represented as a list of coordinates to pixel brightness values, like this:
 ```
 (0, 0) => 0
 (1, 0) => 130
@@ -23,3 +23,9 @@ This gives us the following mapping from coordinates to pixel brightness values:
 (1, 2) => 210
 (2, 2) => 255
 ```
+
+A neural network can be viewed as a function approximator that can learn this mapping. However, first we need to apply some pre-processing to the data. Ideally, the input and output should be centered around zero and have [unit variance](https://en.wikipedia.org/wiki/Feature_scaling#Standardization). In other words, a series of numbers like [-1, 0, 1] is fine, but a series like [0, 130, 255] is not. For now, it's good enough to simply scale all our values so they lie between 0 and 1. That means we'll
+
+* divide x coordinates by the image width
+* divide y coordinates by the image height
+* divide pixel brightness values by 255
