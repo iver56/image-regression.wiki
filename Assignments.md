@@ -1,7 +1,7 @@
 When you're done with the [tutorial](https://github.com/iver56/image-regression/wiki/Tutorial), it's really up to you what you want to do next. However, here are some suggestions:
 
 * See what the neural output image looks like during training
-* Try with bigger images, for example 64x64 or 128x128. For example, load PNG files from your file system.
+* Try with bigger images than 3x3, for example 64x64 or 128x128. For example, load PNG files from your file system. If you try to train on larger images (256x256 or larger), the training process slows down significantly.
 * Try increasing the size of your neural network. Add more layers and add more hidden nodes in each layer.
 
 The three suggestions above are implemented here:
