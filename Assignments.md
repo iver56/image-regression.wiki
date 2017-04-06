@@ -4,8 +4,7 @@ When you're done with the [tutorial](https://github.com/iver56/image-regression/
 * Try with bigger images than 3x3, for example 64x64 or 128x128. For example, load PNG files from your file system. If you try to train on larger images (256x256 or larger), the training process slows down significantly.
 * Try increasing the size of your neural network. Add more layers and add more hidden nodes in each layer.
 
-The three suggestions above are implemented here:
-https://github.com/iver56/image-regression/blob/master/train.py
+The three suggestions above are implemented in [train.py](https://github.com/iver56/image-regression/blob/master/train.py)
 
 Here are some more suggestions, if you have time:
 
