@@ -4,7 +4,7 @@ When you're done with the tutorial, it's really up to you what you want to do ne
 * Try with bigger images, for example 64x64 or 128x128. For example, load PNG files from your file system.
 * Try increasing the size of your neural network. Add more layers and add more hidden nodes in each layer.
 
-The following python module implements the three suggestions above:
+The three suggestions above are implemented here:
 https://github.com/iver56/image-regression/blob/master/train.py
 
 Here are some more suggestions, if you have time:
