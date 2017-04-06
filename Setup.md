@@ -35,3 +35,5 @@ Check your installation by running `python -c "import keras"`. If no error appea
 It's a good idea to tell your integrated development environment (IDE) which Python interpreter you're using, so it can run Python scripts in the correct environment and be smart about coding assistance features such as code completion.
 
 More info: https://docs.continuum.io/anaconda/ide_integration
+
+When you're all set up, move on to the [tutorial](https://github.com/iver56/image-regression/wiki/Tutorial) to get started with the programming
