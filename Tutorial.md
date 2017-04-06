@@ -106,4 +106,6 @@ print('\nPredicted image:')
 print(predicted_image)
 ```
 
-The result may not be perfect, but at least it's a start
+The result may not be perfect, but at least it's a start.
+
+When you're ready to move on, take a look at the [assignments](https://github.com/iver56/image-regression/wiki/Assignments)
