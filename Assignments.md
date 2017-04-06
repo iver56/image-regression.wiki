@@ -1,4 +1,4 @@
-When you're done with the tutorial, it's really up to you what you want to do next. However, here are some suggestions:
+When you're done with the [tutorial](https://github.com/iver56/image-regression/wiki/Tutorial), it's really up to you what you want to do next. However, here are some suggestions:
 
 * See what the neural output image looks like during training
 * Try with bigger images, for example 64x64 or 128x128. For example, load PNG files from your file system.
