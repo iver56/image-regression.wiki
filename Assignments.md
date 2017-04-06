@@ -14,4 +14,4 @@ Here are some more suggestions, if you have time:
 * Encode several images in the same neural network. For starters, you could try to extend the input vector so it has 3 entries instead of 2. The third entry could be a boolean that tells the neural network which of two images it should output. Afterwards, when the neural network is trained, try to "fade" between the images by setting the third input entry to values between 0 and 1.
 * Plot the loss curve. Try different optimizers and compare their convergence rate.
 * Try to standardize the input and output data, and see how that affects the bias of the neural network output. When the (0, 0) coordinates represent the center of the image rather than top left, the neural network will probably learn to fit the center of the image first, rather than the top left area.
-* Try to add more input features. For example, try sin(x*2), cos(x*2), sin(y*2), sin(y*2), sqrt(x), sqrt(y), x**2, y**2, x-0.5, x+0.5, y-0.5, y+0.5
+* Try to add more input features. For example, try sin(x\*2), cos(x\*2), sin(y\*2), sin(y\*2), sqrt(x), sqrt(y), x\*\*2, y\*\*2, x-0.5, x+0.5, y-0.5, y+0.5
