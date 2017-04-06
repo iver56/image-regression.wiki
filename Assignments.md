@@ -8,7 +8,7 @@ The three suggestions above are implemented in [train.py](https://github.com/ive
 
 Here are some more suggestions, if you have time:
 
-* Add support for color output. Basically, you can try to have 3 entries (RGB) in the output vector instead of just one (greyscale).
+* Add support for color output. Basically, you can try to have 3 or 4 entries (RGB or RGBA) in the output vector instead of just one (greyscale). Example implementation: [train_color.py](https://github.com/iver56/image-regression/blob/master/train_color.py)
 * Train the neural network on only a part of the image, and afterwards let it interpolate output values on areas where it hasn't been trained. One way to do this is loading a second image that is a "mask", an image with only black and white pixels, that indicates which of the pixels in the input image should be included in the training data. Example image + mask: [landscape.png](https://github.com/iver56/image-regression/blob/master/landscape.png) and [landscape_mask.png](https://github.com/iver56/image-regression/blob/master/landscape_mask.png)
 * Encode several images in the same neural network. For starters, you could try to extend the input vector so it has 3 entries instead of 2. The third entry could be a boolean that tells the neural network which of two images it should output. Afterwards, when the neural network is trained, try to "fade" between the images by setting the third input entry to values between 0 and 1.
 * Plot the loss curve. [Matplotlib](http://matplotlib.org/) is good for this. Try different optimizers and compare their convergence rate.
